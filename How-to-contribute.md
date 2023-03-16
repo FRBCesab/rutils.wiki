@@ -1,1 +1,22 @@
-This guide...
+This page presents the good pratices to contribute to this R package.
+
+## Workflow
+
+- Fork this repository
+- Clone your fork (you can use RStudio if you want)
+- Create a new branch (optional)
+- Create a new function in the folder `R/`
+- Document your function by using the [Roxygen syntax](https://r-pkgs.org/man.html)
+- Update the package documentation by running `devtools::document()`
+- Check the integrity of the package by running `devtools::check()`
+- Add some [unit tests](https://r-pkgs.org/testing-basics.html#introducing-testthat) for your function in the `tests/` folder (optional)
+- Test your function by running `devtools::test()`
+- Push your changes to GitHub (on the fork repo)
+- Submit a Pull Request (on the original repo)
+- Wait for the review
+
+## Convention
+
+- Use the `lower_snake_case` for naming your objects (variables and functions)
+- Comment your code
+- Use the previous workflow (known as the Forking workflow) to work
