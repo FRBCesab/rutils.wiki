@@ -17,6 +17,6 @@ This page presents the good pratices to contribute to this R package.
 
 ## Convention
 
-- Use the `lower_snake_case` for naming your objects (variables and functions)
-- Comment your code
 - Use the previous workflow (known as the Forking workflow) to work
+- Use the `lower_snake_case` for naming your objects (variables and functions)
+- Try to use the [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/) specification for your commit messages
