@@ -11,6 +11,8 @@ This page presents the good pratices to contribute to this R package.
 - Check the integrity of the package by running `devtools::check()`
 - Add some [unit tests](https://r-pkgs.org/testing-basics.html#introducing-testthat) for your function in the `tests/` folder (optional)
 - Test your function by running `devtools::test()`
+- Add a line in the section **Overview** in the `README.Rmd`
+- Render the `README.Rmd` by running `rmarkdown::render("README.Rmd")`
 - Push your changes to GitHub (on the fork repo)
 - Submit a Pull Request (on the original repo)
 - Wait for the review
