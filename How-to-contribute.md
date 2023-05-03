@@ -17,6 +17,22 @@ This page presents the good pratices to contribute to this R package.
 - Submit a Pull Request (on the original repo)
 - Wait for the review
 
+**Important:** if you want to contribute again, you have keep your fork (and your local copy) up-to-date with the upstream repo. On a terminal, run:
+
+```
+# Add a new remote ----
+git remote add upstream git@github.com:frbcesab/rutils.git
+```
+
+Then, before making any local change, get the new commits from the upstream:
+
+```
+git fetch upstream
+git merge upstream/main
+```
+
+
+
 ## Convention
 
 - Use the previous workflow (known as the Forking workflow) to work
